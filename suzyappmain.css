@@ -1,0 +1,365 @@
+/* Digital CV Styles for Susana Munoz */
+
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #0071ce 0%, #004c87 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Main container */
+body > * {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+/* Profile section */
+img[src="suzy.jpg"] {
+    border-radius: 50%;
+    border: 5px solid #0071ce;
+    box-shadow: 0 8px 20px rgba(0, 113, 206, 0.3);
+    display: block;
+    margin: 0 auto 20px;
+    transition: transform 0.3s ease;
+}
+
+img[src="suzy.jpg"]:hover {
+    transform: scale(1.05);
+}
+
+/* Typography */
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #0071ce;
+    border-bottom: 3px solid #0071ce;
+    padding-bottom: 10px;
+    margin: 25px 0 15px 0;
+    font-size: 1.8em;
+}
+
+h3 {
+    color: #004c87;
+    margin: 20px 0 10px 0;
+    font-size: 1.3em;
+}
+
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+    color: #555;
+}
+
+/* Lists */
+ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+    color: #666;
+}
+
+/* Contact information styling */
+h2:first-of-type + ul {
+    list-style: none;
+    padding: 0;
+    background: linear-gradient(45deg, #f8f9fa, #e9ecef);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+h2:first-of-type + ul li {
+    background: white;
+    margin: 10px 0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border-left: 4px solid #0071ce;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+h2:first-of-type + ul li:hover {
+    transform: translateX(5px);
+}
+
+/* Links */
+a {
+    color: #0071ce;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #004c87;
+    text-decoration: underline;
+}
+
+/* Sections with divs */
+div {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: linear-gradient(45deg, #f8f9fa, #ffffff);
+    border-radius: 10px;
+    border: 1px solid #e9ecef;
+}
+
+/* Skills section */
+.skills {
+    background: linear-gradient(45deg, #fff3cd, #fefefe);
+    border-left: 5px solid #ffc220;
+}
+
+.skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills li {
+    background: white;
+    margin: 10px 0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border-left: 4px solid #ffc220;
+    box-shadow: 0 2px 5px rgba(255, 194, 32, 0.2);
+}
+
+/* Experience section */
+.experience {
+    background: linear-gradient(45deg, #e3f2fd, #fefefe);
+    border-left: 5px solid #0071ce;
+}
+
+.experience h3 {
+    color: #004c87;
+    background: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 113, 206, 0.2);
+}
+
+/* Achievements table */
+.achievements {
+    background: linear-gradient(45deg, #fff9c4, #ffffff);
+    border-left: 5px solid #ffc220;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+caption {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #0071ce;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+th {
+    background: linear-gradient(45deg, #0071ce, #004c87);
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-weight: bold;
+}
+
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e9ecef;
+    transition: background-color 0.2s ease;
+}
+
+tr:hover td {
+    background-color: #f8f9fa;
+}
+
+tr:nth-child(even) td {
+    background-color: #f8f9fa;
+}
+
+/* Footer and contact form */
+footer {
+    background: linear-gradient(135deg, #004c87, #002a5c);
+    color: white;
+    border-radius: 15px;
+    margin-top: 30px;
+}
+
+footer h2 {
+    color: white;
+    border-bottom: 3px solid #ffc220;
+}
+
+/* Form styling */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+form div {
+    margin-bottom: 20px;
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #ecf0f1;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #004c87;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    background: white;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #ffc220;
+    box-shadow: 0 0 10px rgba(255, 194, 32, 0.3);
+}
+
+/* Fieldset for checkboxes */
+fieldset {
+    border: 2px solid #004c87;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 15px 0;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+legend {
+    color: #ecf0f1;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+fieldset div {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+    background: none;
+}
+
+fieldset input[type="checkbox"] {
+    width: auto;
+    margin-right: 10px;
+    transform: scale(1.2);
+}
+
+fieldset label {
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+/* Submit button */
+button {
+    background: linear-gradient(45deg, #ffc220, #e6ac00);
+    color: #004c87;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+button:hover {
+    background: linear-gradient(45deg, #e6ac00, #cc9900);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 194, 32, 0.4);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    body > * {
+        padding: 20px;
+        margin-bottom: 15px;
+    }
+    
+    h1 {
+        font-size: 2em;
+    }
+    
+    h2 {
+        font-size: 1.5em;
+    }
+    
+    img[src="suzy.jpg"] {
+        width: 150px;
+        height: 150px;
+    }
+    
+    table {
+        font-size: 14px;
+    }
+    
+    th, td {
+        padding: 8px;
+    }
+}
+
+/* Animation for page load */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body > * {
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* Hover effects for sections */
+div:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
